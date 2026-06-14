@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WhatsApp Clone Pro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <div class="sidebar">
+
+        <div class="sidebar-header">
+            <h2>Chats</h2>
+            <button id="themeToggle">🌙</button>
+        </div>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search chats...">
+        </div>
+
+        <div class="chat-list">
+
+            <div class="chat-item active" data-name="John">
+                <img src="https://picsum.photos/50?1" alt="John">
+                <div class="chat-info">
+                    <h4>John</h4>
+                    <p>Hey bro!</p>
+                </div>
+                <span class="badge">2</span>
+            </div>
+
+            <div class="chat-item" data-name="Sarah">
+                <img src="https://picsum.photos/50?2" alt="Sarah">
+                <div class="chat-info">
+                    <h4>Sarah</h4>
+                    <p>How are you?</p>
+                </div>
+                <span class="badge">5</span>
+            </div>
+
+            <div class="chat-item" data-name="David">
+                <img src="https://picsum.photos/50?3" alt="David">
+                <div class="chat-info">
+                    <h4>David</h4>
+                    <p>See you later</p>
+                </div>
+                <span class="badge">1</span>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="chat-area">
+
+        <div class="chat-header">
+            <img src="https://picsum.photos/50?1" alt="Profile">
+            <h3>John</h3>
+        </div>
+
+        <div class="messages">
+
+            <div class="message received">
+                Hello Emmanuel 👋
+                <div class="time">09:00</div>
+            </div>
+
+            <div class="message sent">
+                Hi John!
+                <div class="time">09:01</div>
+            </div>
+
+        </div>
+
+        <div class="message-box">
+            <input type="text" placeholder="Type a message...">
+            <button>Send</button>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
